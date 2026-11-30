@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nabalkishorepande.github.io/decision-books/sitemap.xml
