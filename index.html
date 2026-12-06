@@ -46,6 +46,21 @@
 .footer a{color:#E3EAF2}
 @media(max-width:760px){.top{padding-left:22px;padding-right:22px}}
 @media(max-width:430px){.top{padding-left:15px;padding-right:15px}.footer{padding-left:15px;padding-right:15px}}
+
+/* Main navigation */
+.site-nav{display:flex;align-items:center;gap:22px;margin-left:auto;margin-right:28px}
+.site-nav a{color:#E3EAF2;text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.025em;padding:8px 0;border-bottom:1px solid transparent}
+.site-nav a:hover,.site-nav a:focus-visible{color:#FFFFFF;border-bottom-color:var(--gold);outline:none}
+.site-nav a:last-child{color:#E8D6AE}
+@media(max-width:760px){
+  .top{height:auto;min-height:76px;flex-wrap:wrap;padding-top:13px;padding-bottom:10px;row-gap:5px}
+  .site-nav{order:3;width:100%;margin:3px 0 0;justify-content:center;gap:clamp(14px,5vw,28px)}
+  .site-nav a{font-size:12px}
+}
+@media(max-width:430px){
+  .site-nav{gap:clamp(10px,4vw,17px)}
+  .site-nav a{font-size:11px}
+}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Decision Books","url":"https://nabalkishorepande.github.io/decision-books/","author":{"@type":"Person","name":"Nabal Kishore Pande","sameAs":"https://www.linkedin.com/in/nabal-kishore-pande/"},"description":"Books and practical workbooks on decision-making, strategy, execution and professional English."}</script>
 <script type="application/ld+json">
@@ -75,7 +90,16 @@
 {"@type":"Question","name":"Where can I buy these books?","acceptedAnswer":{"@type":"Answer","text":"Use the View Book or retailer links on each catalogue entry or its dedicated book page. Retailer, edition and availability details are shown on those pages."}}
 ]}</script>
 </head>
-<body><header class="wrap top"><a class="brand" href="./" style="text-decoration:none">DECISION BOOKS</a><small>Nabal Kishore Pande&nbsp; / &nbsp;Author and Publisher</small></header>
+<body><header class="wrap top">
+<a class="brand" href="./" style="text-decoration:none">DECISION BOOKS</a>
+<nav class="site-nav" aria-label="Main navigation">
+<a href="./">Home</a>
+<a href="#catalogue">Catalogue</a>
+<a href="#about">About</a>
+<a href="free-resources.html">Free Resources</a>
+</nav>
+<small>Nabal Kishore Pande&nbsp; / &nbsp;Author and Publisher</small>
+</header>
 <main class="wrap"><section class="hero"><div><div class="eyebrow">Books for decisions and professional capability</div><h1>Make clearer decisions. Put better thinking to work.</h1><p>Explore practical books and workbooks for people who need to assess situations, choose priorities, prepare for important opportunities and carry decisions into action.</p></div><div class="hero-note">Useful thinking begins with the right question, follows the evidence and ends in a considered next step.</div></section>
 <section class="toolbar" aria-label="Catalogue search and filters"><label class="search"><span class="sr">Search books</span><input id="q" type="search" placeholder="Search by title, subject or reader need…"></label><div class="filters"><button class="filter" data-filter="all" aria-pressed="true">All books</button><button class="filter" data-filter="decision">Decision Books</button><button class="filter" data-filter="institutional">Institutional Books</button><button class="filter" data-filter="professional">Professional Books</button><button class="filter" data-filter="english">English Proficiency</button></div></section>
 <section class="choice-section" aria-labelledby="start-here-heading">
@@ -103,7 +127,7 @@
     <article class="path-card"><h3>When English affects an academic or professional goal</h3><p>Choose <strong>Interview Failure Due to English</strong> for spoken interview performance, an <strong>Academic Word Engine</strong> title for academic vocabulary and writing, or the <strong>Cognitive Test Readiness Framework</strong> for preparation planning.</p><a class="text-link" href="books/interview-failure-due-to-english/">Interview English</a> &nbsp;·&nbsp; <a class="text-link" href="books/the-academic-word-engine/">Academic Word Engine</a> &nbsp;·&nbsp; <a class="text-link" href="books/cognitive-test-readiness-framework/">Test readiness</a></article>
   </div>
 </section>
-<div class="section-head"><div><div class="eyebrow">The catalogue</div><h2>Find the right book for your purpose</h2></div><p id="count" aria-live="polite">13 publications and editions</p></div>
+<div class="section-head" id="catalogue"><div><div class="eyebrow">The catalogue</div><h2>Find the right book for your purpose</h2></div><p id="count" aria-live="polite">13 publications and editions</p></div>
 <section class="catalogue-section" data-section="decision" aria-labelledby="decision-heading"><div class="section-head"><div><div class="eyebrow">Browse the collection</div><h2 id="decision-heading">Decision Books</h2></div><p>Methods and practical tools for judgement, strategy, problem diagnosis and execution.</p></div><div class="grid"><article class="book" data-cat="decision" data-search="decide well better decisions incomplete information uncertainty evidence judgment"><div class="cover"><img class="cover-image" src="assets/covers.jpg" alt="Cover of Decide Well" style="left:-0%;top:-0%"></div><div class="book-meta"><div class="category">Decision-making</div><h3><a class="book-title-link" href="books/decide-well/">Decide Well</a></h3><p>For managers, project leads, researchers and professionals who must choose a supplier, method, budget or course of action before all the facts are available. The eight-stage method helps you separate evidence from assumptions, compare options, test critical uncertainties and record a decision you can review.</p><a class="details-link" href="books/decide-well/">Explore book details <span aria-hidden="true">→</span></a><div class="book-actions"><a class="buy" href="https://leanpub.com/decide-well" target="_blank" rel="noopener">View book</a></div></div></article>
 <article class="book" data-cat="decision" data-search="the decision that changed nothing assumptions evidence decision quality"><div class="cover"><img class="cover-image" src="assets/covers.jpg" alt="Cover of The Decision That Changed Nothing" style="left:-100%;top:-0%"></div><div class="book-meta"><div class="category">Evidence and judgement</div><h3><a class="book-title-link" href="books/the-decision-that-changed-nothing/">The Decision That Changed Nothing</a></h3><p>For people weighing a career change or a small business decision, especially when a detailed plan depends on assumptions that have not been tested. Through Daniel Mercer’s story, this short introduction shows how to identify the belief that matters most, test it with useful evidence and choose a reasonable next step.</p><a class="details-link" href="books/the-decision-that-changed-nothing/">Explore book details <span aria-hidden="true">→</span></a><div class="book-actions"><a class="buy" href="https://leanpub.com/the-decision-that-changed-nothing" target="_blank" rel="noopener">View book</a></div></div></article>
 <article class="book" data-cat="decision" data-search="diagnose first problem diagnosis root cause solution problem solving"><div class="cover"><img class="cover-image" src="assets/covers.jpg" alt="Cover of Diagnose First" style="left:-200%;top:-0%"></div><div class="book-meta"><div class="category">Problem diagnosis</div><h3><a class="book-title-link" href="books/diagnose-first/">Diagnose First</a></h3><p>For managers, team leaders, business owners, consultants and analysts dealing with recurring delays, falling sales, service failures or performance problems. The eight-stage diagnostic process helps you establish what is happening, compare possible causes, test explanations and verify whether an intervention has addressed the real problem.</p><a class="details-link" href="books/diagnose-first/">Explore book details <span aria-hidden="true">→</span></a><div class="book-actions"><a class="buy" href="https://leanpub.com/diagnose-first" target="_blank" rel="noopener">View book</a></div></div></article>
@@ -129,7 +153,7 @@
     <article class="faq-item"><h3>Where can I find buying information?</h3><p>Open a book’s detail page or use its retailer link. The listed page provides the available edition and retailer information.</p></article>
   </div>
 </section>
-<section class="about"><h2>About this publishing catalogue</h2><div><p>Decision Books brings together publications by Nabal Kishore Pande on decision quality, strategic focus, problem diagnosis, readiness and execution, alongside books on professional and academic English.</p><p>The catalogue is organised around the questions readers need to resolve: What is the real problem? What evidence is available? Which priority matters now? What preparation is required? What should happen next?</p><p>Each title links to its listed publisher or retailer page for further details and purchasing information.</p><p>Author profile: <a href="https://www.linkedin.com/in/nabal-kishore-pande/" rel="me noopener" target="_blank">Connect with Nabal Kishore Pande on LinkedIn</a>.</p></div></section></main>
+<section class="about" id="about"><h2>About this publishing catalogue</h2><div><p>Decision Books brings together publications by Nabal Kishore Pande on decision quality, strategic focus, problem diagnosis, readiness and execution, alongside books on professional and academic English.</p><p>The catalogue is organised around the questions readers need to resolve: What is the real problem? What evidence is available? Which priority matters now? What preparation is required? What should happen next?</p><p>Each title links to its listed publisher or retailer page for further details and purchasing information.</p><p>Author profile: <a href="https://www.linkedin.com/in/nabal-kishore-pande/" rel="me noopener" target="_blank">Connect with Nabal Kishore Pande on LinkedIn</a>.</p></div></section></main>
 <footer class="wrap footer"><div><strong>DECISION BOOKS</strong><br>Nabal Kishore Pande | Author and Publisher</div><div><a href="https://www.linkedin.com/in/nabal-kishore-pande/" rel="me noopener" target="_blank">LinkedIn profile</a><br>© <span id="year">2026</span> Decision Books</div></footer>
 <script>
 const q=document.getElementById('q'),cards=[...document.querySelectorAll('.book')],sections=[...document.querySelectorAll('.catalogue-section')],buttons=[...document.querySelectorAll('.filter')],count=document.getElementById('count'),empty=document.getElementById('empty');let active='all';
